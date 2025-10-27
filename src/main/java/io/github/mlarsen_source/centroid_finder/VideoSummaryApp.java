@@ -1,8 +1,14 @@
-import java.awt.image.BufferedImage;
+package io.github.mlarsen_source.centroid_finder;
+
 import java.io.File;
+import java.io.IOException;
 import java.io.PrintWriter;
 import java.util.List;
-import javax.imageio.ImageIO;
+
+import org.jcodec.api.JCodecException;
+
+import java.time.LocalTime;
+import java.time.Duration;
 
 /**
  * The Image Summary Application.
@@ -28,30 +34,48 @@ import javax.imageio.ImageIO;
  * Usage:
  *   java ImageSummaryApp <input_image> <hex_target_color> <threshold>
  */
-public class ImageSummaryApp {
-    public static void main(String[] args) {
-        if (args.length < 3) {
-            System.out.println("Usage: java ImageSummaryApp <input_image> <hex_target_color> <threshold>");
+public class VideoSummaryApp {
+    public static void main(String[] args) throws IOException, JCodecException {
+        LocalTime startTime = LocalTime.now();
+        
+        if (args.length != 4) {
+            System.out.println("Usage: java ImageSummaryApp <input_image> <output_path> <hex_target_color> <threshold>");
             return;
         }
+
+        for (int i = 0; i < args.length; i++) {
+            if (i == 0) {
+                System.out.println("Video path: " + args[i]);
+            } else if (i == 1) {
+                System.out.println("Output path: " + args[i]);
+            } else if (i == 2) {
+                System.out.println("Hex target color: " + args[i]);
+            } else if (i == 3) {
+                System.out.println("Threshold: " + args[i]);
+            }
+        }
         
-        String inputImagePath = args[0];
-        String hexTargetColor = args[1];
+        String videoPath = args[0];
+        String outputPath = args[1];
+        String hexTargetColor = args[2];
         int threshold = 0;
         try {
-            threshold = Integer.parseInt(args[2]);
+            threshold = Integer.parseInt(args[3]);
         } catch (NumberFormatException e) {
             System.err.println("Threshold must be an integer.");
             return;
         }
         
-        BufferedImage inputImage = null;
-        try {
-            inputImage = ImageIO.read(new File(inputImagePath));
-        } catch (Exception e) {
-            System.err.println("Error loading image: " + inputImagePath);
-            e.printStackTrace();
-            return;
+        String[] extension = videoPath.split("\\.");
+        String ext = extension[extension.length-1].toLowerCase();
+        if (!ext.equals("mp4")) {
+            throw new IllegalArgumentException("Video type must be mp4");
+        }
+
+        File video = new File(videoPath);
+        
+        if (!video.exists()) {
+            throw new IllegalArgumentException("No such file path exists");
         }
         
         // Parse the target color from a hex string (format RRGGBB) into a 24-bit integer (0xRRGGBB)
@@ -67,35 +91,26 @@ public class ImageSummaryApp {
         ColorDistanceFinder distanceFinder = new EuclideanColorDistance();
         ImageBinarizer binarizer = new DistanceImageBinarizer(distanceFinder, targetColor, threshold);
         
-        // Binarize the input image.
-        int[][] binaryArray = binarizer.toBinaryArray(inputImage);
-        BufferedImage binaryImage = binarizer.toBufferedImage(binaryArray);
-        
-        // Write the binarized image to disk as "binarized.png".
-        try {
-            ImageIO.write(binaryImage, "png", new File("binarized.png"));
-            System.out.println("Binarized image saved as binarized.png");
-        } catch (Exception e) {
-            System.err.println("Error saving binarized image.");
-            e.printStackTrace();
-        }
         
         // Create an ImageGroupFinder using a BinarizingImageGroupFinder with a DFS-based BinaryGroupFinder.
         ImageGroupFinder groupFinder = new BinarizingImageGroupFinder(binarizer, new DfsBinaryGroupFinder());
         
-        // Find connected groups in the input image.
-        // The BinarizingImageGroupFinder is expected to internally binarize the image,
-        // then locate connected groups of white pixels.
-        List<Group> groups = groupFinder.findConnectedGroups(inputImage);
+
+        VideoProcessor videoProcessor = new VideoProcessor(video);
+        VideoGroupFinder videoGroupFinder = new VideoGroupFinder(videoProcessor, groupFinder);
+        List<TimedCoordinate> groups = videoGroupFinder.getTimeGroups();
         
         // Write the groups information to a CSV file "groups.csv".
-        try (PrintWriter writer = new PrintWriter("groups.csv")) {
-            for (Group group : groups) {
+        try (PrintWriter writer = new PrintWriter(outputPath)) {
+            for (TimedCoordinate group : groups) {
                 writer.println(group.toCsvRow());
             }
-            System.out.println("Groups summary saved as groups.csv");
+            System.out.println("TimedCoordinate results saved at "+ outputPath);
+            LocalTime endTime = LocalTime.now();
+
+            System.out.println("Duration: " + Duration.between(startTime, endTime));
         } catch (Exception e) {
-            System.err.println("Error writing groups.csv");
+            System.err.println("Error writing " + outputPath);
             e.printStackTrace();
         }
     }

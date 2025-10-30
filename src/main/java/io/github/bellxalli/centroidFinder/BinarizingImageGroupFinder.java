@@ -1,5 +1,8 @@
+package io.github.bellxalli.centroidFinder;
+
 import java.awt.image.BufferedImage;
 import java.util.List;
+
 
 /**
  * An implementation of the ImageGroupFinder interface that first binarizes a given image and then finds
@@ -37,6 +40,10 @@ public class BinarizingImageGroupFinder implements ImageGroupFinder {
      */
     @Override
     public List<Group> findConnectedGroups(BufferedImage image) {
-        return null;
+        
+        int[][] binaryArray = binarizer.toBinaryArray(image);
+        List<Group> groups = groupFinder.findConnectedGroups(binaryArray);
+        
+        return groups;
     }
 }

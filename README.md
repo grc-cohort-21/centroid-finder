@@ -1,5 +1,7 @@
 # centroid-finder
 
+.
+
 ## *DO THIS FIRST* Wave 0: AI Rules 
 AI is *NOT ALLOWED* for generating implementations of the classes.
 AI is allowed for helping you make test cases.
@@ -13,6 +15,8 @@ For this wave, please have each partner make a commit below with their username 
 
 "I, YOUR_GITHUB_USERNAME, understand that AI is ONLY to be used for tests, and that every commit that I use AI for must start with 'AI Used'"
 
+I, abdirashidexe, understand that AI is ONLY to be used for tests, and that every commit that I use AI for must start with 'AI Used'
+I, ShawnN003, understand that AI is ONLY to be used for tests, and that every commit that I use AI for must start with 'AI Used'
 ## Wave 1: Understand
 Read through ImageSummaryApp in detail with your partner. Understand what each part does. This will involve looking through and reading ALL of the other classes records and interfaces. This will take a long time, but it is worth it! Do not skimp on this part, you will regret it! Also look at the sampleInput and sampleOutput folders to understand what comes in and what goes out.
 

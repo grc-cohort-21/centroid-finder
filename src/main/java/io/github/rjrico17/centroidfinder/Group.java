@@ -1,3 +1,5 @@
+package io.github.rjrico17.centroidfinder;
+
 /**
  * Represents a group of contiguous pixels in an image.
  * The top-left cell of the array (row:0, column:0) is considered to be coordinate (x:0, y:0).
@@ -31,11 +33,11 @@ public record Group(int size, Coordinate centroid) implements Comparable<Group> 
         if (comp != 0) {
             return comp;
         }
-        comp = Integer.compare(this.centroid().x(), other.centroid().x());
+        comp = Integer.compare(other.centroid().x(), this.centroid().x());
         if (comp != 0) {
             return comp;
         }
-        return Integer.compare(this.centroid().y(), other.centroid().y());
+        return Integer.compare(other.centroid().y(), this.centroid().y());
     }
 
     /**

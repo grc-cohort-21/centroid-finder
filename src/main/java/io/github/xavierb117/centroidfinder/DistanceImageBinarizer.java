@@ -1,3 +1,4 @@
+package io.github.xavierb117.centroidfinder;
 import java.awt.image.BufferedImage;
 
 /**
@@ -45,7 +46,23 @@ public class DistanceImageBinarizer implements ImageBinarizer {
      */
     @Override
     public int[][] toBinaryArray(BufferedImage image) {
-        return null;
+        int height = image.getHeight();
+        int width = image.getWidth();
+        int[][] doubleArr = new int[height][width];
+
+        for(int i = 0; i < height; i++)
+        {
+            for(int j = 0; j < width; j++)
+            {
+                int argb = image.getRGB(j, i);
+                int rgb = argb & 0xFFFFFF;
+                double distance = distanceFinder.distance(targetColor, rgb);
+                if(distance < threshold) doubleArr[i][j] = 1;
+                else doubleArr[i][j] = 0;
+            }
+        }
+
+        return doubleArr;
     }
 
     /**
@@ -58,6 +75,24 @@ public class DistanceImageBinarizer implements ImageBinarizer {
      */
     @Override
     public BufferedImage toBufferedImage(int[][] image) {
-        return null;
+        int height = image.length;
+        int width = image[0].length;
+        BufferedImage img = new BufferedImage(width, height, BufferedImage.TYPE_INT_RGB);
+
+        for(int i = 0; i < height; i++)
+        {
+            for(int j = 0; j < width; j++)
+            {
+                if(image[i][j] == 1)
+                {
+                    img.setRGB(j, i, 0xFFFFFF);
+                }
+                else if(image[i][j] == 0)
+                {
+                    img.setRGB(j, i, 0x000000);
+                }
+            }
+        }
+        return img;
     }
 }

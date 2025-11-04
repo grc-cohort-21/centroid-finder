@@ -1,3 +1,5 @@
+package io.JesseChum.centroidfinder;
+
 import java.awt.image.BufferedImage;
 
 /**
@@ -45,7 +47,23 @@ public class DistanceImageBinarizer implements ImageBinarizer {
      */
     @Override
     public int[][] toBinaryArray(BufferedImage image) {
-        return null;
+        int height = image.getHeight();
+        int width = image.getWidth();
+        //get the image width
+        int[][] result = new int[height][width];
+        //set an integer 2D array to new array
+        //loop through the height and width? (rows and columns?)
+        for(int r = 0; r < height; r++){
+            for(int c = 0; c < width; c++){
+                //setting color to the images?
+                int imageColor = (image.getRGB(c, r) & 0x00FFFFFF);
+                double distance = distanceFinder.distance(targetColor, imageColor);
+                if(distance <= threshold){
+                    result[r][c] = 1;
+                }
+            }
+        }
+        return result;
     }
 
     /**
@@ -58,6 +76,20 @@ public class DistanceImageBinarizer implements ImageBinarizer {
      */
     @Override
     public BufferedImage toBufferedImage(int[][] image) {
-        return null;
+        int height = image.length;
+        int width = image[0].length;
+
+        BufferedImage returnable = new BufferedImage(width, height, BufferedImage.TYPE_INT_RGB);
+        for(int r = 0; r < image.length; r++){
+            for(int c = 0; c < image[r].length; c++){
+                if(image[r][c] == 1){
+                    returnable.setRGB(c, r, 0xFFFFFF);
+                }
+                else{
+                    returnable.setRGB(c, r, 0x000000);
+                }
+            }
+        }
+        return returnable;
     }
 }

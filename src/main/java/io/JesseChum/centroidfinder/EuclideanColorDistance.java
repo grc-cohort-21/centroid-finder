@@ -1,3 +1,5 @@
+package io.JesseChum.centroidfinder;
+
 public class EuclideanColorDistance implements ColorDistanceFinder {
     /**
      * Returns the euclidean color distance between two hex RGB colors.
@@ -19,6 +21,37 @@ public class EuclideanColorDistance implements ColorDistanceFinder {
      */
     @Override
     public double distance(int colorA, int colorB) {
-        return 0;
+
+    // int redDiff = colorA.red - colorB.green;
+    // int greenDiff= colorA.green - colorB.green;
+    // int blueDiff = colorA.blue - colorB.blue;
+    
+    int r1 =  (colorA & 0xFF0000) >> 16;
+    int r2  = (colorB & 0xFF0000) >> 16;
+
+    int g1 = (colorA & 0x00FF00) >> 8;
+    int g2 = (colorB & 0x00FF00) >> 8;
+
+    int b1 = (colorA & 0x0000FF);
+    int b2 = (colorB & 0x0000FF);
+
+      
+    // int r1 =  (colorA >> 16) & 0xFF0000 ;
+    // int r2  = (colorB >> 16) & 0xFF0000;
+
+    // int g1 = (colorA >> 8) & 0x00FF00;
+    // int g2 = (colorB >> 8) & 0x00FF00;
+
+    // int b1 = (colorA) & 0x0000FF;
+    // int b2 = (colorB) & 0x0000FF;
+
+    double subRed = (r1 - r2);
+    double subGreen = (g1 - g2);
+    double subBlue = (b1 - b2);
+        
+
+    double distance = (Math.sqrt(Math.pow((subRed), 2.0) + Math.pow((subGreen), 2.0) + Math.pow((subBlue), 2.0)));
+
+    return distance;
     }
 }

@@ -1,3 +1,4 @@
+package io.github.arcjun01.centroid_finder;
 public class EuclideanColorDistance implements ColorDistanceFinder {
     /**
      * Returns the euclidean color distance between two hex RGB colors.
@@ -19,6 +20,22 @@ public class EuclideanColorDistance implements ColorDistanceFinder {
      */
     @Override
     public double distance(int colorA, int colorB) {
-        return 0;
+         // Extract RGB components
+        int r1 = (colorA >> 16) & 0xFF;
+        int g1 = (colorA >> 8) & 0xFF;
+        int b1 = colorA & 0xFF;
+
+        int r2 = (colorB >> 16) & 0xFF;
+        int g2 = (colorB >> 8) & 0xFF;
+        int b2 = colorB & 0xFF;
+
+        // Compute the Euclidean distance
+        double distance = Math.sqrt(
+            Math.pow(r1 - r2, 2) +
+            Math.pow(g1 - g2, 2) +
+            Math.pow(b1 - b2, 2)
+        );
+
+        return distance;
     }
 }

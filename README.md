@@ -3,6 +3,7 @@
 ## *DO THIS FIRST* Wave 0: AI Rules 
 AI is *NOT ALLOWED* for generating implementations of the classes.
 AI is allowed for helping you make test cases.
+AI is now allowed for video parts so long as we understand what AI is doing.
 
 Don't have it just create the tests mindlessly for you though! Make sure you're actively involved in making the tests.
 
@@ -11,7 +12,7 @@ EVERY COMMIT THAT USES AI MUST START WITH THE COMMIT MESSAGE "AI Used" AND IT MU
 
 For this wave, please have each partner make a commit below with their username acknowledging that they understand the rules, according to the following format:
 
-"I, YOUR_GITHUB_USERNAME, understand that AI is ONLY to be used for tests, and that every commit that I use AI for must start with 'AI Used'"
+"I, bellxalli and emilymenken, understand that AI is ONLY to be used for tests, and that every commit that I use AI for must start with 'AI Used'"
 
 ## Wave 1: Understand
 Read through ImageSummaryApp in detail with your partner. Understand what each part does. This will involve looking through and reading ALL of the other classes records and interfaces. This will take a long time, but it is worth it! Do not skimp on this part, you will regret it! Also look at the sampleInput and sampleOutput folders to understand what comes in and what goes out.
@@ -62,5 +63,5 @@ This will compile your files and run the main method in ImageSummaryApp against 
 Once you have confirmed it is working, clean up your code, make sure it's committed and pushed, and make a PR to submit. Great job!
 
 ## Optional Wave 7: Enhancements?
-If you want to, you can make a new branch to start experimenting. See if you can come up with a better color distance method (hint: look up perceptual color spaces). See if you can make your code more efficient or mor suited to spotting salamanders! Experiment with other test files. PLEASE MAKE SURE THIS IS IN A SEPARATE BRANCH FROM YOUR SUBMISSION.
+If you want to, you can make a new branch to start experimenting. See if you can come up with a better color distance method (hint: look up perceptual color spaces). See if you can make your code more efficient or more suited to spotting salamanders! Experiment with other test files. PLEASE MAKE SURE THIS IS IN A SEPARATE BRANCH FROM YOUR SUBMISSION.
 

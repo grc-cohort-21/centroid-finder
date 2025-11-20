@@ -1,0 +1,7 @@
+io\jessechum\centroidfinder\DistanceImageBianarizerTest$MockDistanceFinder.class
+io\jessechum\centroidfinder\VideoFrameAnalyzer.class
+io\jessechum\centroidfinder\VideoParserTest.class
+io\jessechum\centroidfinder\EuclideanColorDistanceTest.class
+io\jessechum\centroidfinder\DfsBinaryTests.class
+io\jessechum\centroidfinder\EuclideanColorDistanceTests.class
+io\jessechum\centroidfinder\DistanceImageBianarizerTest.class

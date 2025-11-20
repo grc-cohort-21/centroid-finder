@@ -1,3 +1,5 @@
+package io.github.rjrico17.centroidfinder;
+
 public class EuclideanColorDistance implements ColorDistanceFinder {
     /**
      * Returns the euclidean color distance between two hex RGB colors.
@@ -19,6 +21,21 @@ public class EuclideanColorDistance implements ColorDistanceFinder {
      */
     @Override
     public double distance(int colorA, int colorB) {
-        return 0;
+        int r1 = redConverter(colorA);
+        int r2 = redConverter(colorB);
+        int g1 = greenConverter(colorA);
+        int g2 = greenConverter(colorB);
+        int b1 = blueConverter(colorA);
+        int b2 = blueConverter(colorB);
+        return Math.sqrt((r1 - r2)*(r1 - r2) + (g1 - g2)*(g1 - g2) + (b1 - b2)*(b1 - b2));
+    }
+    public int redConverter(int col) {
+        return (col & 0xFF0000) >> 16;
+    }
+    public int greenConverter(int col) {
+        return (col & 0x00FF00) >> 8;
+    }
+    public int blueConverter(int col) {
+        return (col & 0x0000FF);
     }
 }

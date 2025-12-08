@@ -24,7 +24,8 @@ app.use(express.json());
 
 // Resolve paths from .env
 const VIDEOS_DIR = process.env.VIDEOS_DIR || "/videos";
-const RESULTS_DIR = process.env.RESULTS_DIR || "/results";
+const RESULTS_DIR = path.join(__dirname, "processor", "target");
+app.use("/results", express.static(RESULTS_DIR));
 const JAR_PATH = process.env.JAR_PATH || "/results/centroidfinder-1.0-SNAPSHOT-jar-with-dependencies.jar";
 
 

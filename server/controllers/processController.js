@@ -22,7 +22,7 @@ export function processVideo(VIDEOS_DIR, RESULTS_DIR, JAR_PATH) {
 
     const job = createJob();
     const outputPath = path.join(RESULTS_DIR, `${job.jobId}.csv`);
-
+ console.log("CSV will be stored at:", outputPath);
     try {
       const child = spawn(
         "java",

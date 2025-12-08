@@ -1,0 +1,412 @@
+{
+  "bf60e851-dfe9-458a-9f60-7827a5de9240": {
+    "jobId": "bf60e851-dfe9-458a-9f60-7827a5de9240",
+    "inputPath": "C:\\Users\\bezat\\OneDrive\\Desktop\\SDEV334\\centroid-finder\\server\\public\\videos\\salamander.mp4",
+    "outputCsv": "public/results/bf60e851-dfe9-458a-9f60-7827a5de9240.csv",
+    "status": "submitted",
+    "progress": 0,
+    "created": "2025-12-05T01:16:44.414Z",
+    "targetColor": "#4f0908",
+    "threshold": 50
+  },
+  "7a722900-a244-4d2b-bdf3-b9af4056b1d1": {
+    "jobId": "7a722900-a244-4d2b-bdf3-b9af4056b1d1",
+    "inputPath": "C:\\Users\\bezat\\OneDrive\\Desktop\\SDEV334\\centroid-finder\\server\\public\\videos\\salamander.mp4",
+    "outputCsv": "public/results/7a722900-a244-4d2b-bdf3-b9af4056b1d1.csv",
+    "status": "processing",
+    "progress": 0,
+    "created": "2025-12-05T01:39:44.361Z",
+    "targetColor": "#520908",
+    "threshold": 50
+  },
+  "e60dc1c8-aa2f-48ad-a847-ff906314f09a": {
+    "jobId": "e60dc1c8-aa2f-48ad-a847-ff906314f09a",
+    "inputPath": "C:\\Users\\bezat\\OneDrive\\Desktop\\SDEV334\\centroid-finder\\server\\public\\videos\\salamander.mp4",
+    "outputCsv": "public/results/e60dc1c8-aa2f-48ad-a847-ff906314f09a.csv",
+    "status": "submitted",
+    "progress": 0,
+    "created": "2025-12-05T01:44:33.311Z",
+    "targetColor": "#580504",
+    "threshold": 50
+  },
+  "7b425177-a1e5-4935-84e6-bf66236f5e30": {
+    "jobId": "7b425177-a1e5-4935-84e6-bf66236f5e30",
+    "inputPath": "C:\\Users\\bezat\\OneDrive\\Desktop\\SDEV334\\centroid-finder\\server\\public\\videos\\salamander.mp4",
+    "outputCsv": "public/results/7b425177-a1e5-4935-84e6-bf66236f5e30.csv",
+    "status": "processing",
+    "progress": 0,
+    "created": "2025-12-05T01:46:56.483Z",
+    "targetColor": "#52090a",
+    "threshold": 50
+  },
+  "20db3651-45f5-4dd3-9e27-cafe8eae1eb0": {
+    "jobId": "20db3651-45f5-4dd3-9e27-cafe8eae1eb0",
+    "inputPath": "C:\\Users\\bezat\\OneDrive\\Desktop\\SDEV334\\centroid-finder\\server\\public\\videos\\salamander.mp4",
+    "outputCsv": "public/results/20db3651-45f5-4dd3-9e27-cafe8eae1eb0.csv",
+    "status": "processing",
+    "progress": 0,
+    "created": "2025-12-05T01:56:27.824Z",
+    "targetColor": "#530604",
+    "threshold": 50
+  },
+  "0e425c77-e961-401d-97ec-6204871775cf": {
+    "jobId": "0e425c77-e961-401d-97ec-6204871775cf",
+    "inputPath": "C:\\Users\\bezat\\OneDrive\\Desktop\\SDEV334\\centroid-finder\\server\\public\\videos\\salamander.mp4",
+    "outputCsv": "public/results/0e425c77-e961-401d-97ec-6204871775cf.csv",
+    "status": "processing",
+    "progress": 0,
+    "created": "2025-12-05T01:58:40.347Z",
+    "targetColor": "#d1313e",
+    "threshold": 50
+  },
+  "57969995-1778-49d8-bfe4-c0637afc3ab3": {
+    "jobId": "57969995-1778-49d8-bfe4-c0637afc3ab3",
+    "inputPath": "C:\\Users\\bezat\\OneDrive\\Desktop\\SDEV334\\centroid-finder\\server\\public\\videos\\salamander.mp4",
+    "outputCsv": "public/results/57969995-1778-49d8-bfe4-c0637afc3ab3.csv",
+    "status": "completed",
+    "progress": 100,
+    "created": "2025-12-05T02:05:40.568Z",
+    "targetColor": "#620a0b",
+    "threshold": 50
+  },
+  "ac25d6c2-b060-483c-bab4-caf5b0d92c44": {
+    "jobId": "ac25d6c2-b060-483c-bab4-caf5b0d92c44",
+    "inputPath": "C:\\Users\\bezat\\OneDrive\\Desktop\\SDEV334\\centroid-finder\\server\\public\\videos\\salamander.mp4",
+    "outputCsv": "public/results/ac25d6c2-b060-483c-bab4-caf5b0d92c44.csv",
+    "status": "completed",
+    "progress": 100,
+    "created": "2025-12-05T02:07:09.953Z",
+    "targetColor": "#530b0c",
+    "threshold": 50
+  },
+  "eac7d62c-adbd-4447-9201-121302d06eab": {
+    "jobId": "eac7d62c-adbd-4447-9201-121302d06eab",
+    "inputPath": "C:\\Users\\bezat\\OneDrive\\Desktop\\SDEV334\\centroid-finder\\server\\public\\videos\\salamander.mp4",
+    "outputCsv": "C:\\Users\\bezat\\OneDrive\\Desktop\\SDEV334\\centroid-finder\\server\\server\\public\\results\\eac7d62c-adbd-4447-9201-121302d06eab.csv",
+    "status": "completed",
+    "progress": 100,
+    "created": "2025-12-05T03:00:26.237Z",
+    "targetColor": "#510604",
+    "threshold": 50
+  },
+  "f2561114-94bd-48f3-9c4d-24d159cf42ee": {
+    "jobId": "f2561114-94bd-48f3-9c4d-24d159cf42ee",
+    "inputPath": "C:\\Users\\bezat\\OneDrive\\Desktop\\SDEV334\\centroid-finder\\server\\public\\videos\\salamander.mp4",
+    "outputCsv": "C:\\Users\\bezat\\OneDrive\\Desktop\\SDEV334\\centroid-finder\\server\\server\\public\\results\\f2561114-94bd-48f3-9c4d-24d159cf42ee.csv",
+    "status": "completed",
+    "progress": 100,
+    "created": "2025-12-05T03:11:31.311Z",
+    "targetColor": "#540a0b",
+    "threshold": 50
+  },
+  "336005c0-7fa6-4e68-a797-254f8a07f833": {
+    "jobId": "336005c0-7fa6-4e68-a797-254f8a07f833",
+    "inputPath": "C:\\Users\\lizaK\\College\\sdev335\\centroid_finder\\server\\public\\videos\\salamanderShort.mp4",
+    "outputCsv": "C:\\Users\\lizaK\\College\\sdev335\\centroid_finder\\server\\public\\results\\336005c0-7fa6-4e68-a797-254f8a07f833.csv",
+    "status": "completed",
+    "progress": 100,
+    "created": "2025-12-05T03:29:39.827Z",
+    "targetColor": "#45000a",
+    "threshold": 50
+  },
+  "8acbfc4f-5d9b-4cb2-b509-31333df6462b": {
+    "jobId": "8acbfc4f-5d9b-4cb2-b509-31333df6462b",
+    "inputPath": "C:\\Users\\lizaK\\College\\sdev335\\centroid_finder\\server\\public\\videos\\salamanderShort.mp4",
+    "outputCsv": "C:\\Users\\lizaK\\College\\sdev335\\centroid_finder\\server\\public\\results\\8acbfc4f-5d9b-4cb2-b509-31333df6462b.csv",
+    "status": "completed",
+    "progress": 100,
+    "created": "2025-12-05T03:37:04.434Z",
+    "targetColor": "#674ab4",
+    "threshold": 50
+  },
+  "8698eb15-3f8c-4afa-9678-a55b11d77cbd": {
+    "jobId": "8698eb15-3f8c-4afa-9678-a55b11d77cbd",
+    "inputPath": "C:\\Users\\lizaK\\College\\sdev335\\centroid_finder\\server\\public\\videos\\salamanderShort.mp4",
+    "outputCsv": "C:\\Users\\lizaK\\College\\sdev335\\centroid_finder\\server\\public\\results\\8698eb15-3f8c-4afa-9678-a55b11d77cbd.csv",
+    "status": "completed",
+    "progress": 100,
+    "created": "2025-12-06T01:45:32.359Z",
+    "targetColor": "#47030e",
+    "threshold": 50
+  },
+  "264b5796-4c7b-4236-ac65-e4cef0e5916d": {
+    "jobId": "264b5796-4c7b-4236-ac65-e4cef0e5916d",
+    "inputPath": "C:\\Users\\lizaK\\College\\sdev335\\centroid_finder\\server\\public\\videos\\salamanderShort.mp4",
+    "outputCsv": "C:\\Users\\lizaK\\College\\sdev335\\centroid_finder\\server\\public\\results\\264b5796-4c7b-4236-ac65-e4cef0e5916d.csv",
+    "status": "completed",
+    "progress": 100,
+    "created": "2025-12-06T08:20:48.178Z",
+    "targetColor": "#46010e",
+    "threshold": "17"
+  },
+  "65921128-9af2-4f2f-a4c8-52c65d2d181d": {
+    "jobId": "65921128-9af2-4f2f-a4c8-52c65d2d181d",
+    "inputPath": "C:\\Users\\lizaK\\College\\sdev335\\centroid_finder\\server\\public\\videos\\salamanderShort.mp4",
+    "outputCsv": "C:\\Users\\lizaK\\College\\sdev335\\centroid_finder\\server\\public\\results\\65921128-9af2-4f2f-a4c8-52c65d2d181d.csv",
+    "status": "completed",
+    "progress": 100,
+    "created": "2025-12-06T23:39:56.894Z",
+    "targetColor": "#4e0611",
+    "threshold": "17"
+  },
+  "9684507d-f161-4c36-82c7-70bae5c71c74": {
+    "jobId": "9684507d-f161-4c36-82c7-70bae5c71c74",
+    "inputPath": "C:\\Users\\lizaK\\College\\sdev335\\centroid_finder\\server\\public\\videos\\salamanderShort.mp4",
+    "outputCsv": "C:\\Users\\lizaK\\College\\sdev335\\centroid_finder\\server\\public\\results\\9684507d-f161-4c36-82c7-70bae5c71c74.csv",
+    "status": "completed",
+    "progress": 100,
+    "created": "2025-12-07T00:52:16.792Z",
+    "targetColor": "#44020d",
+    "threshold": "14"
+  },
+  "e64b0049-5b82-4680-8cca-184b5cc0bfa1": {
+    "jobId": "e64b0049-5b82-4680-8cca-184b5cc0bfa1",
+    "inputPath": "C:\\Users\\lizaK\\College\\sdev335\\centroid_finder\\server\\public\\videos\\salamanderShort.mp4",
+    "outputCsv": "C:\\Users\\lizaK\\College\\sdev335\\centroid_finder\\server\\public\\results\\e64b0049-5b82-4680-8cca-184b5cc0bfa1.csv",
+    "status": "completed",
+    "progress": 100,
+    "created": "2025-12-07T01:02:46.337Z",
+    "targetColor": "#43030d",
+    "threshold": "9"
+  },
+  "18424860-43b4-4d48-bff8-b17aaa044e39": {
+    "jobId": "18424860-43b4-4d48-bff8-b17aaa044e39",
+    "inputPath": "C:\\Users\\lizaK\\College\\sdev335\\centroid_finder\\server\\public\\videos\\salamander.mp4",
+    "outputCsv": "C:\\Users\\lizaK\\College\\sdev335\\centroid_finder\\server\\public\\results\\18424860-43b4-4d48-bff8-b17aaa044e39.csv",
+    "status": "completed",
+    "progress": 100,
+    "created": "2025-12-07T04:05:14.257Z",
+    "targetColor": "#530a0a",
+    "threshold": 50
+  },
+  "1d6962d0-a500-465f-8607-4dfbd9386073": {
+    "jobId": "1d6962d0-a500-465f-8607-4dfbd9386073",
+    "inputPath": "C:\\Users\\lizaK\\College\\sdev335\\centroid_finder\\server\\public\\videos\\salamander.mp4",
+    "outputCsv": "C:\\Users\\lizaK\\College\\sdev335\\centroid_finder\\server\\public\\results\\1d6962d0-a500-465f-8607-4dfbd9386073.csv",
+    "status": "completed",
+    "progress": 100,
+    "created": "2025-12-07T04:23:27.471Z",
+    "targetColor": "#5c0f0d",
+    "threshold": "11"
+  },
+  "a813544d-2181-46b3-a0ce-402ace6c07bb": {
+    "jobId": "a813544d-2181-46b3-a0ce-402ace6c07bb",
+    "inputPath": "C:\\Users\\lizaK\\College\\sdev335\\centroid_finder\\server\\public\\videos\\salamanderShort.mp4",
+    "outputCsv": "C:\\Users\\lizaK\\College\\sdev335\\centroid_finder\\server\\public\\results\\a813544d-2181-46b3-a0ce-402ace6c07bb.csv",
+    "status": "completed",
+    "progress": 100,
+    "created": "2025-12-07T04:26:28.551Z",
+    "targetColor": "#4a0311",
+    "threshold": "16"
+  },
+  "09428b53-a5a0-4964-8781-f6fd2b859708": {
+    "jobId": "09428b53-a5a0-4964-8781-f6fd2b859708",
+    "inputPath": "C:\\Users\\lizaK\\College\\sdev335\\centroid_finder\\server\\public\\videos\\salamanderShort.mp4",
+    "outputCsv": "C:\\Users\\lizaK\\College\\sdev335\\centroid_finder\\server\\public\\results\\09428b53-a5a0-4964-8781-f6fd2b859708.csv",
+    "status": "completed",
+    "progress": 100,
+    "created": "2025-12-07T04:31:54.968Z",
+    "targetColor": "#4b0110",
+    "threshold": 50
+  },
+  "acfac75f-4aca-4172-92fa-eeeebca723d5": {
+    "jobId": "acfac75f-4aca-4172-92fa-eeeebca723d5",
+    "inputPath": "C:\\Users\\lizaK\\College\\sdev335\\centroid_finder\\server\\public\\videos\\salamanderShort.mp4",
+    "outputCsv": "C:\\Users\\lizaK\\College\\sdev335\\centroid_finder\\server\\public\\results\\acfac75f-4aca-4172-92fa-eeeebca723d5.csv",
+    "status": "completed",
+    "progress": 100,
+    "created": "2025-12-07T04:57:45.892Z",
+    "targetColor": "#43030d",
+    "threshold": "32"
+  },
+  "5ffa4cd2-2d1d-415e-bf83-d7cee9ccc56e": {
+    "jobId": "5ffa4cd2-2d1d-415e-bf83-d7cee9ccc56e",
+    "inputPath": "C:\\Users\\lizaK\\College\\sdev335\\centroid_finder\\server\\public\\videos\\salamanderShort.mp4",
+    "outputCsv": "C:\\Users\\lizaK\\College\\sdev335\\centroid_finder\\server\\public\\results\\5ffa4cd2-2d1d-415e-bf83-d7cee9ccc56e.csv",
+    "status": "completed",
+    "progress": 100,
+    "created": "2025-12-07T05:01:40.784Z",
+    "targetColor": "#43030d",
+    "threshold": "33"
+  },
+  "1346edc5-0169-43dc-b6a8-429bbca7eea0": {
+    "jobId": "1346edc5-0169-43dc-b6a8-429bbca7eea0",
+    "inputPath": "C:\\Users\\lizaK\\College\\sdev335\\centroid_finder\\server\\public\\videos\\salamanderShort.mp4",
+    "outputCsv": "C:\\Users\\lizaK\\College\\sdev335\\centroid_finder\\server\\public\\results\\1346edc5-0169-43dc-b6a8-429bbca7eea0.csv",
+    "status": "completed",
+    "progress": 100,
+    "created": "2025-12-07T05:18:49.706Z",
+    "targetColor": "#44020c",
+    "threshold": "33"
+  },
+  "745e9bd6-c051-4638-a4a0-02ead298248d": {
+    "jobId": "745e9bd6-c051-4638-a4a0-02ead298248d",
+    "inputPath": "C:\\Users\\lizaK\\College\\sdev335\\centroid_finder\\server\\public\\videos\\salamanderShort.mp4",
+    "outputCsv": "C:\\Users\\lizaK\\College\\sdev335\\centroid_finder\\server\\public\\results\\745e9bd6-c051-4638-a4a0-02ead298248d.csv",
+    "status": "completed",
+    "progress": 100,
+    "created": "2025-12-07T05:26:35.061Z",
+    "targetColor": "#44020c",
+    "threshold": "25"
+  },
+  "81b495f2-0343-480b-ba15-825b0c495d92": {
+    "jobId": "81b495f2-0343-480b-ba15-825b0c495d92",
+    "inputPath": "C:\\Users\\lizaK\\College\\sdev335\\centroid_finder\\server\\public\\videos\\salamanderShort.mp4",
+    "outputCsv": "C:\\Users\\lizaK\\College\\sdev335\\centroid_finder\\server\\public\\results\\81b495f2-0343-480b-ba15-825b0c495d92.csv",
+    "status": "completed",
+    "progress": 100,
+    "created": "2025-12-07T05:58:28.944Z",
+    "targetColor": "#43010d",
+    "threshold": 50
+  },
+  "890f4c6f-95ab-4112-b98e-6148ff6d2fc0": {
+    "jobId": "890f4c6f-95ab-4112-b98e-6148ff6d2fc0",
+    "inputPath": "C:\\Users\\lizaK\\College\\sdev335\\centroid_finder\\server\\public\\videos\\salamanderShort.mp4",
+    "outputCsv": "C:\\Users\\lizaK\\College\\sdev335\\centroid_finder\\server\\public\\results\\890f4c6f-95ab-4112-b98e-6148ff6d2fc0.csv",
+    "status": "completed",
+    "progress": 100,
+    "created": "2025-12-07T21:16:16.200Z",
+    "targetColor": "#47000a",
+    "threshold": 50
+  },
+  "22a8ae28-85a9-4ef8-9d96-0a49ff7f78d1": {
+    "jobId": "22a8ae28-85a9-4ef8-9d96-0a49ff7f78d1",
+    "inputPath": "C:\\Users\\lizaK\\College\\sdev335\\centroid_finder\\server\\public\\videos\\salamanderShort.mp4",
+    "outputCsv": "C:\\Users\\lizaK\\College\\sdev335\\centroid_finder\\server\\public\\results\\22a8ae28-85a9-4ef8-9d96-0a49ff7f78d1.csv",
+    "status": "completed",
+    "progress": 100,
+    "created": "2025-12-07T21:18:13.310Z",
+    "targetColor": "#40000a",
+    "threshold": 50
+  },
+  "f593d732-cf61-4162-9216-067440bbbc78": {
+    "jobId": "f593d732-cf61-4162-9216-067440bbbc78",
+    "inputPath": "C:\\Users\\lizaK\\College\\sdev335\\centroid_finder\\server\\public\\videos\\salamanderShort.mp4",
+    "outputCsv": "C:\\Users\\lizaK\\College\\sdev335\\centroid_finder\\server\\public\\results\\f593d732-cf61-4162-9216-067440bbbc78.csv",
+    "status": "completed",
+    "progress": 100,
+    "created": "2025-12-07T21:28:31.586Z",
+    "targetColor": "#4c0914",
+    "threshold": 50
+  },
+  "1455f129-b3f6-433e-bd91-a5df8912fd7c": {
+    "jobId": "1455f129-b3f6-433e-bd91-a5df8912fd7c",
+    "inputPath": "C:\\Users\\lizaK\\College\\sdev335\\centroid_finder\\server\\public\\videos\\salamanderShort.mp4",
+    "outputCsv": "C:\\Users\\lizaK\\College\\sdev335\\centroid_finder\\server\\public\\results\\1455f129-b3f6-433e-bd91-a5df8912fd7c.csv",
+    "status": "completed",
+    "progress": 100,
+    "created": "2025-12-07T21:31:00.308Z",
+    "targetColor": "#45010c",
+    "threshold": 50
+  },
+  "a6d639eb-411d-4f02-a9fc-7196bfbba1cb": {
+    "jobId": "a6d639eb-411d-4f02-a9fc-7196bfbba1cb",
+    "inputPath": "C:\\Users\\lizaK\\College\\sdev335\\centroid_finder\\server\\public\\videos\\salamanderShort.mp4",
+    "outputCsv": "C:\\Users\\lizaK\\College\\sdev335\\centroid_finder\\server\\public\\results\\videos\\a6d639eb-411d-4f02-a9fc-7196bfbba1cb.csv",
+    "status": "completed",
+    "progress": 100,
+    "created": "2025-12-07T21:47:33.870Z",
+    "targetColor": "#47000a",
+    "threshold": 50
+  },
+  "2b0a66eb-49cb-4463-925f-aaa1ca256a1b": {
+    "jobId": "2b0a66eb-49cb-4463-925f-aaa1ca256a1b",
+    "inputPath": "C:\\Users\\lizaK\\College\\sdev335\\centroid_finder\\server\\public\\videos\\salamanderShort.mp4",
+    "outputCsv": "C:\\Users\\lizaK\\College\\sdev335\\centroid_finder\\server\\public\\results\\videos\\2b0a66eb-49cb-4463-925f-aaa1ca256a1b.csv",
+    "status": "completed",
+    "progress": 100,
+    "created": "2025-12-07T21:50:32.651Z",
+    "targetColor": "#48040f",
+    "threshold": 50
+  },
+  "ec41ed23-589f-45c7-994b-87dda316afd9": {
+    "jobId": "ec41ed23-589f-45c7-994b-87dda316afd9",
+    "inputPath": "C:\\Users\\lizaK\\College\\sdev335\\centroid_finder\\server\\public\\videos\\salamanderShort.mp4",
+    "outputCsv": "C:\\Users\\lizaK\\College\\sdev335\\centroid_finder\\server\\public\\results\\ec41ed23-589f-45c7-994b-87dda316afd9.csv",
+    "status": "completed",
+    "progress": 100,
+    "created": "2025-12-07T21:53:12.026Z",
+    "targetColor": "#45020c",
+    "threshold": "42"
+  },
+  "27943f27-67b5-46a2-afa3-a5a120dc0265": {
+    "jobId": "27943f27-67b5-46a2-afa3-a5a120dc0265",
+    "inputPath": "C:\\Users\\lizaK\\College\\sdev335\\centroid_finder\\server\\public\\videos\\salamanderShort.mp4",
+    "outputCsv": "C:\\Users\\lizaK\\College\\sdev335\\centroid_finder\\server\\public\\results\\27943f27-67b5-46a2-afa3-a5a120dc0265.csv",
+    "status": "completed",
+    "progress": 100,
+    "created": "2025-12-07T22:37:42.047Z",
+    "targetColor": "#44020c",
+    "threshold": 50
+  },
+  "ecb419b1-a02d-4f24-86fa-a74d4f2881cd": {
+    "jobId": "ecb419b1-a02d-4f24-86fa-a74d4f2881cd",
+    "inputPath": "C:\\Users\\lizaK\\College\\sdev335\\centroid_finder\\server\\public\\videos\\salamanderShort.mp4",
+    "outputCsv": "C:\\Users\\lizaK\\College\\sdev335\\centroid_finder\\server\\public\\results\\ecb419b1-a02d-4f24-86fa-a74d4f2881cd.csv",
+    "status": "completed",
+    "progress": 100,
+    "created": "2025-12-07T22:38:34.882Z",
+    "targetColor": "#42000c",
+    "threshold": 50
+  },
+  "293489d1-f9ab-4070-bcc6-12dab01ef7d5": {
+    "jobId": "293489d1-f9ab-4070-bcc6-12dab01ef7d5",
+    "inputPath": "C:\\Users\\lizaK\\College\\sdev335\\centroid_finder\\server\\public\\videos\\salamanderShort.mp4",
+    "outputCsv": "C:\\Users\\lizaK\\College\\sdev335\\centroid_finder\\server\\public\\results\\293489d1-f9ab-4070-bcc6-12dab01ef7d5.csv",
+    "status": "completed",
+    "progress": 100,
+    "created": "2025-12-07T22:53:11.392Z",
+    "targetColor": "#560413",
+    "threshold": 50
+  },
+  "3714da8d-dbe2-4d6e-b7ca-66c3acd60300": {
+    "jobId": "3714da8d-dbe2-4d6e-b7ca-66c3acd60300",
+    "inputPath": "C:\\Users\\lizaK\\College\\sdev335\\centroid_finder\\server\\public\\videos\\salamanderShort.mp4",
+    "outputCsv": "C:\\Users\\lizaK\\College\\sdev335\\centroid_finder\\server\\public\\results\\3714da8d-dbe2-4d6e-b7ca-66c3acd60300.csv",
+    "status": "completed",
+    "progress": 100,
+    "created": "2025-12-07T22:54:50.133Z",
+    "targetColor": "#4e0310",
+    "threshold": 50
+  },
+  "4768d06e-3f2a-4777-891d-f81647adb338": {
+    "jobId": "4768d06e-3f2a-4777-891d-f81647adb338",
+    "inputPath": "C:\\Users\\lizaK\\College\\sdev335\\centroid_finder\\server\\public\\videos\\salamanderShort.mp4",
+    "outputCsv": "C:\\Users\\lizaK\\College\\sdev335\\centroid_finder\\server\\public\\results\\4768d06e-3f2a-4777-891d-f81647adb338.csv",
+    "status": "completed",
+    "progress": 100,
+    "created": "2025-12-07T23:14:29.359Z",
+    "targetColor": "#46020f",
+    "threshold": 50
+  },
+  "92d9ea98-f756-4fec-a6ba-874079cbc005": {
+    "jobId": "92d9ea98-f756-4fec-a6ba-874079cbc005",
+    "inputPath": "C:\\Users\\lizaK\\College\\sdev335\\centroid_finder\\server\\public\\videos\\salamanderShort.mp4",
+    "outputCsv": "C:\\Users\\lizaK\\College\\sdev335\\centroid_finder\\server\\public\\results\\92d9ea98-f756-4fec-a6ba-874079cbc005.csv",
+    "status": "completed",
+    "progress": 100,
+    "created": "2025-12-08T01:30:09.547Z",
+    "targetColor": "#490410",
+    "threshold": 50
+  },
+  "7c0a430d-fe38-4835-ad10-fa37897b1df3": {
+    "jobId": "7c0a430d-fe38-4835-ad10-fa37897b1df3",
+    "inputPath": "C:\\Users\\lizaK\\College\\sdev335\\centroid_finder\\server\\public\\videos\\salamanderShort.mp4",
+    "outputCsv": "C:\\Users\\lizaK\\College\\sdev335\\centroid_finder\\server\\public\\results\\7c0a430d-fe38-4835-ad10-fa37897b1df3.csv",
+    "status": "completed",
+    "progress": 100,
+    "created": "2025-12-08T01:30:44.086Z",
+    "targetColor": "#490008",
+    "threshold": 50
+  },
+  "c5e82faa-36fd-499c-b836-cb9b8c6f8f05": {
+    "jobId": "c5e82faa-36fd-499c-b836-cb9b8c6f8f05",
+    "inputPath": "C:\\Users\\lizaK\\College\\sdev335\\centroid_finder\\server\\public\\videos\\salamanderShort.mp4",
+    "outputCsv": "C:\\Users\\lizaK\\College\\sdev335\\centroid_finder\\server\\public\\results\\c5e82faa-36fd-499c-b836-cb9b8c6f8f05.csv",
+    "status": "completed",
+    "progress": 100,
+    "created": "2025-12-08T01:32:16.444Z",
+    "targetColor": "#44020d",
+    "threshold": 50
+  }
+}

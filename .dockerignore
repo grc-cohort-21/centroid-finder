@@ -1,0 +1,12 @@
+target/
+*.log
+*.class
+*.jar
+node_modules
+.git
+.vscode
+processor/sampleInput
+processor/sampleOutput
+outputFrames
+.gitignore
+README.md
